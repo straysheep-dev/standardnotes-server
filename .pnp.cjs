@@ -4147,7 +4147,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@npmcli-query-npm-3.0.0-53c05bcb30-7d8e2984f9.zip/node_modules/@npmcli/query/",\
         "packageDependencies": [\
           ["@npmcli/query", "npm:3.0.0"],\
-          ["postcss-selector-parser", "npm:6.0.13"]\
+          ["postcss-selector-parser", "npm:6.1.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -9721,15 +9721,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["cssesc", [\
-      ["npm:3.0.0", {\
-        "packageLocation": "./.yarn/cache/cssesc-npm-3.0.0-15ec56f86f-0e161912c1.zip/node_modules/cssesc/",\
-        "packageDependencies": [\
-          ["cssesc", "npm:3.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["dargs", [\
       ["npm:7.0.0", {\
         "packageLocation": "./.yarn/cache/dargs-npm-7.0.0-62701e0c7a-b8f1e3cba5.zip/node_modules/dargs/",\
@@ -14771,11 +14762,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["postcss-selector-parser", [\
-      ["npm:6.0.13", {\
-        "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-6.0.13-f732d92326-e779aa1f8c.zip/node_modules/postcss-selector-parser/",\
+      ["npm:6.1.6", {\
+        "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-6.1.6-319565d880-5ed6171221.zip/node_modules/postcss-selector-parser/",\
         "packageDependencies": [\
-          ["postcss-selector-parser", "npm:6.0.13"],\
-          ["cssesc", "npm:3.0.0"],\
+          ["postcss-selector-parser", "npm:6.1.6"],\
           ["util-deprecate", "npm:1.0.2"]\
         ],\
         "linkType": "HARD"\
